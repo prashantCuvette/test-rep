@@ -1,2 +1,5 @@
-# test-rep
-Test Repo
+# Pull This Repo
+
+```javascript
+git clone https://github.com/prashantCuvette/test-rep.git
+```
